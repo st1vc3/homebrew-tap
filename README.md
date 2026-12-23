@@ -7,5 +7,6 @@ Homebrew formulas for st1vc3's apps.
 | `brew install st1vc3/tap/lethyn` | [lethyn](https://github.com/st1vc3/lethyn): a Markdown note editor for the terminal with a live, animated link graph ([formula](Formula/lethyn.rb)) |
 | `brew install --cask st1vc3/tap/obojeno` | [obojeno](https://github.com/st1vc3/obojeno): wallpaper-driven Material You theming for macOS ([cask](Casks/obojeno.rb)) |
 
-Each app's repository makes its formula or cask: lethyn's `packaging/homebrew/`, obojeno's
-`scripts/cask.sh` (its release workflow updates the cask here).
+Each app's release workflow writes its formula or cask here when a version is released, with a
+deploy key that can push to this repository and nowhere else. The sources are in each app's
+repository: lethyn's `packaging/homebrew/`, obojeno's `scripts/cask.sh`.
