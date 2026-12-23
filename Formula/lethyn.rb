@@ -1,30 +1,30 @@
 class Lethyn < Formula
   desc "Markdown vault editor for the terminal with a live, animated link graph"
   homepage "https://github.com/st1vc3/lethyn"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   # Prebuilt binaries from the GitHub release, so installing needs no Rust and no build.
   # packaging/homebrew/update-formula.sh rewrites the version and the four sums for a release.
   on_macos do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.1/lethyn-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "a479e0a964ac1a9e09ff77aa3f4f27c923d884f51769ac08804805a5050e8b41"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "4613627cbb72b38efbd8aabbebb2dc4c97353abb761691826fafffd411f4e094"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.1/lethyn-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "9183e8beb380712773e3ebad79cdc2dbecb2dee1343052c9099b61f351758608"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "20f1de4341a2daabd067b03e7a605868872ae5c5539d1a9d3b1bf16f494ce125"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.1/lethyn-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d58a984b99afd1ae5bc39fcf851483e9fddcfca2e865ecfa011c73c2977fb0ef"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "5f32406a1c79fab4956f08d525d8ef177ea74946842f8a1c4457523f205d2889"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.1/lethyn-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "24c81acc57eaccebcee788de6ea96ba626b21366578778e9aa13fee755d4f4b7"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "386444c81b4d462abad76c28c417c7878d763f19f744c6a98342f87df2a2cc64"
     end
   end
 
@@ -38,7 +38,8 @@ class Lethyn < Formula
       or WezTerm (not inside tmux/screen):
         lethyn ~/path/to/vault
       Without a vault it opens a generated demo vault. Hold Esc inside for all keys.
-      Colours and transparency: `lethyn --init-config` writes ~/.config/lethyn/lethyn.yml.
+      Settings: `lethyn --init-config` writes $XDG_CONFIG_HOME/lethyn/lethyn.yml
+      (~/.config/lethyn/lethyn.yml when XDG_CONFIG_HOME isn't set).
     EOS
   end
 
