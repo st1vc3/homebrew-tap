@@ -17,6 +17,7 @@ CI (`.github/workflows/ci.yml`) taps this checkout and runs, on macOS:
 
 ```sh
 brew tap st1vc3/tap "$PWD"          # from a clone of this repository
+brew trust st1vc3/tap               # brew audit loads only trusted taps
 brew readall --aliases st1vc3/tap
 brew style st1vc3/tap
 brew audit --strict --online --tap st1vc3/tap
