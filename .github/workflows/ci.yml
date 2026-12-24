@@ -22,3 +22,7 @@ jobs:
       - run: brew readall --aliases st1vc3/tap
       - run: brew style st1vc3/tap
       - run: brew audit --strict --online --tap st1vc3/tap
+        env:
+          # The online audit asks GitHub's API about the apps' repositories; without a token a
+          # shared runner IP soon hits the anonymous rate limit.
+          HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
