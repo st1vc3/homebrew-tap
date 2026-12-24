@@ -1,30 +1,30 @@
 class Lethyn < Formula
   desc "Markdown vault editor for the terminal with a live, animated link graph"
   homepage "https://github.com/st1vc3/lethyn"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   # Prebuilt binaries from the GitHub release, so installing needs no Rust and no build.
   # packaging/homebrew/update-formula.sh rewrites the version and the four sums for a release.
   on_macos do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-aarch64-apple-darwin.tar.gz"
-      sha256 "4613627cbb72b38efbd8aabbebb2dc4c97353abb761691826fafffd411f4e094"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-aarch64-apple-darwin.tar.gz"
+      sha256 "80db61299d9db27d7ad16a8e97d19eeb0902325a2c6c8f1e5c029fd79fa64e74"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-x86_64-apple-darwin.tar.gz"
-      sha256 "20f1de4341a2daabd067b03e7a605868872ae5c5539d1a9d3b1bf16f494ce125"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-x86_64-apple-darwin.tar.gz"
+      sha256 "0197439b2ddb124845f8c0ace3f655cdbae1ddbe5d563c2078debaa2adbcdc27"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5f32406a1c79fab4956f08d525d8ef177ea74946842f8a1c4457523f205d2889"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7ed5bd3b66c7abf5318fd10681f9dcf596a117238df1eca1d26025a4c2903d5f"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.2/lethyn-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "386444c81b4d462abad76c28c417c7878d763f19f744c6a98342f87df2a2cc64"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "6bce661a6ee96fe7ad39bc9c9395e60c37f95fe5409f1649f0c7a89e18e21e7f"
     end
   end
 
