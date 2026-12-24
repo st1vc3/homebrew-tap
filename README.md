@@ -10,3 +10,14 @@ Homebrew formulas for st1vc3's apps.
 Each app's release workflow writes its formula or cask here when a version is released, with a
 deploy key that can push to this repository and nowhere else. The sources are in each app's
 repository: lethyn's `packaging/homebrew/`, obojeno's `scripts/cask.sh`.
+
+## Checks
+
+CI (`.github/workflows/ci.yml`) taps this checkout and runs, on macOS:
+
+```sh
+brew tap st1vc3/tap "$PWD"          # from a clone of this repository
+brew readall --aliases st1vc3/tap
+brew style st1vc3/tap
+brew audit --strict --online --tap st1vc3/tap
+```

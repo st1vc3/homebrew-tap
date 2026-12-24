@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    # The cask is macOS only, and brew audits casks only on macOS.
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Tap the checkout as st1vc3/tap
+        run: brew tap st1vc3/tap "$GITHUB_WORKSPACE"
+      - run: brew readall --aliases st1vc3/tap
+      - run: brew style st1vc3/tap
+      - run: brew audit --strict --online --tap st1vc3/tap

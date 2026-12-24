@@ -1,0 +1,11 @@
+# Weekly updates, one pull request per ecosystem. The formula and cask are
+# written by the apps' release workflows, not by Dependabot.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]
