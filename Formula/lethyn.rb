@@ -1,11 +1,11 @@
 class Lethyn < Formula
   desc "Markdown vault editor for the terminal with a live, animated link graph"
   homepage "https://github.com/st1vc3/lethyn"
-  version "0.2.3"
   license "MIT"
 
   # Prebuilt binaries from the GitHub release, so installing needs no Rust and no build.
-  # packaging/homebrew/update-formula.sh rewrites the version and the four sums for a release.
+  # packaging/homebrew/update-formula.sh rewrites the urls and the four sums for a release; Homebrew
+  # reads the version from the urls.
   on_macos do
     on_arm do
       url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-aarch64-apple-darwin.tar.gz"
