@@ -1,6 +1,6 @@
 cask "obojeno" do
-  version "0.1.9"
-  sha256 "bbe43bcadf706dd3e34bae4e9abc42303c82662af3c3625e346613b22496fa4b"
+  version "0.1.10"
+  sha256 "7dddd8c816746eac73fd1ef2c1723b2d7e8368f04b02ac976ddee5c46619f9c4"
 
   url "https://github.com/st1vc3/obojeno/releases/download/v#{version}/Obojeno-#{version}.zip"
   name "obojeno"
