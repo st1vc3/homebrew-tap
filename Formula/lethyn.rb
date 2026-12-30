@@ -8,23 +8,23 @@ class Lethyn < Formula
   # reads the version from the urls.
   on_macos do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-aarch64-apple-darwin.tar.gz"
-      sha256 "80db61299d9db27d7ad16a8e97d19eeb0902325a2c6c8f1e5c029fd79fa64e74"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.4/lethyn-0.2.4-aarch64-apple-darwin.tar.gz"
+      sha256 "34fb5879844202912be08d7c5a5bc39bb817feb60e1927bbbeac5bf0b382e1f0"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-x86_64-apple-darwin.tar.gz"
-      sha256 "0197439b2ddb124845f8c0ace3f655cdbae1ddbe5d563c2078debaa2adbcdc27"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.4/lethyn-0.2.4-x86_64-apple-darwin.tar.gz"
+      sha256 "b31f8c848916b62971f80f1b5717c2be1cecb4f3dbb88680d2152dff55af6f3e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7ed5bd3b66c7abf5318fd10681f9dcf596a117238df1eca1d26025a4c2903d5f"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.4/lethyn-0.2.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f7e3212179fad2952c1eb41d3234500e5a7087060fc74152198ac59638c23b47"
     end
     on_intel do
-      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.3/lethyn-0.2.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6bce661a6ee96fe7ad39bc9c9395e60c37f95fe5409f1649f0c7a89e18e21e7f"
+      url "https://github.com/st1vc3/lethyn/releases/download/v0.2.4/lethyn-0.2.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9cd381ed5c1103fad4a03b6db94c53b38878d580a6119a06ec92d0ced5c108cc"
     end
   end
 
