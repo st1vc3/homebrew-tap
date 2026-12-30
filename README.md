@@ -1,6 +1,6 @@
 # st1vc3/homebrew-tap
 
-Homebrew formulas for st1vc3's apps.
+Homebrew formulas and casks for st1vc3's apps.
 
 | Install | |
 |---|---|
